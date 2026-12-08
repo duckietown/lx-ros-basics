@@ -39,8 +39,8 @@ that you created a fork):
 
 - 💻 Make sure all the Docker images on your laptop/desktop are up to date: `dts desktop update`
 
-- 🚙 Update your Duckiebot: `dts duckiebot update ROBOTNAME`
-(where `ROBOTNAME` is the name of your Duckiebot - real or virtual.)
+- 🚙 Update your Duckiebot: `dts duckiebot update ROBOT_NAME`
+(where `ROBOT_NAME` is the name of your Duckiebot - real or virtual.)
 
 
 ## 3. Work on the exercise
@@ -118,20 +118,20 @@ From here, you can click anywhere on the window and click [ENTER] to make it bec
 You can build the code with 
 
 ```
-dts code build -R ROBOTNAME
+dts code build -R ROBOT_NAME
 ```
 
-where ROBOTNAME can be either a real or virtual robot. 
+where ROBOT_NAME can be either a real or virtual robot. 
 
 ### Testing the code
 
 Then you may run your code with 
 
 ```
-dts code workbench -R ROBOTNAME [-m]
+dts code workbench -R ROBOT_NAME [-m]
 ```
 
-where ROBOTNAME can be either a real or virtual robot, but if it is a virtual robot, you should include the `-m` option
+where ROBOT_NAME can be either a real or virtual robot, but if it is a virtual robot, you should include the `-m` option
 to indicate that you want to test it in the Duckiematrix. 
 
 
